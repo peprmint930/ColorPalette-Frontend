@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* src/index.css 파일의 .color-picker-wrapper 스타일 */
+
+.content-area {
+    display: flex;
+    width: 100%; 
+    margin-top: 20px;
+    flex-direction: column;
+    /* 🌟 모든 요소를 수평 중앙에 정렬 🌟 */
+    align-items: center; 
+}
+
+.color-picker-wrapper {
+    width: 90vw; 
+    
+    /* 중앙 정렬을 위해 margin-left/right: auto는 그대로 둡니다. */
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px; 
+    
+    display: flex;
+    /* 🌟🌟 컨테이너 내부의 피커와 시각화 창을 중앙으로 모으기 🌟🌟 */
+    justify-content: center; 
+    align-items: flex-start;
+}
+
+/* 목록 영역도 중앙 정렬 */
+.content-area ul {
+    text-align: center;
+}
+/* 목록 항목들을 가로로 중앙에 배치하기 위해 인라인 블록 적용 */
+.content-area li {
+    display: inline-flex !important; 
+    margin-right: 20px;
+    justify-content: center;
+}
